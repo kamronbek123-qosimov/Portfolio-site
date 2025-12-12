@@ -32,7 +32,7 @@ html {
   margin: 50px;
   border-radius: 20px;
   padding: 10px;
-  width: 500px;
+  max-width: 500px;
   border: 3px solid #4f46e5;
 animation: shadowPulse 2s infinite ease-in-out;
     /* box-shadow: 5px 5px 10px #00eaff,-5px -5px 10px #ff00ff; */
@@ -66,7 +66,7 @@ align-items: center;
   overflow-x: scroll;
   scrollbar-width: none; /* Firefox */
   -ms-overflow-style: none;  /* Internet Explorer 10+ */
-  width: 230px;
+  max-width: 230px;
   height: 250px;
 }
 .img2 {
@@ -118,7 +118,7 @@ border: 5px solid #4f46e5;
   color: white;
   font-size: 20px;
   font-weight: 600;
-width: 100%;
+max-width: 100%;
 }
 .btn__links:hover{
   color: black;
@@ -130,8 +130,8 @@ width: 100%;
 margin-top: 50px;
 }
 /* glow */
-.Glow-btn {
-  width: 250px;
+.Glow-btn { 
+width: 240px;
   padding: 14px 32px;
     font-size: 16px;
     color: #fff;
@@ -177,4 +177,63 @@ margin-top: 50px;
   color: black;
     box-shadow: 0 0 20px #365555;
     transform: scale(1.03);
+}
+
+/* glow tugadi */
+/* respons */
+@media (max-width: 769px){
+.logo{
+  flex-direction: column;
+}
+.wrapper__animated{
+  margin-right: 50px;
+}
+.desc__slayd{
+  align-items: center;
+}
+.slayd{
+margin-top: 19px;
+}
+.buttons{
+  margin-top: 0px;
+  gap: 50px;
+}
+.Glow-btn{
+  margin-bottom: 20px;
+  max-width: 200px;
+}
+.btn__links{
+  font-size: 20px;
+}
+.logo{
+  gap: 0px;
+  margin-bottom: 0px;
+}
+}
+@media (max-width: 481px){
+  .desc__div{
+    max-width: 400px;
+    margin-right: 0px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+  }
+.p__slayd{
+  margin-bottom: 10px;
+}
+.wrapper__animated{
+  display: flex;
+  gap: 0px;
+  flex-direction: column;
+}
+.buttons{
+  flex-direction: column;
+  gap: 20px;
+  margin-left: 10px;
+}
+.Glow-btn{
+   width: 90%;
+   margin: 0 auto;
+  max-width: 400px;
+  font-size: 20px;
+}
 }
